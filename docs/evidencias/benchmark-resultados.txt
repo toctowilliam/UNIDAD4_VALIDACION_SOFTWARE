@@ -1,0 +1,12 @@
+
+> gestor-tareas-auditoria-u4@1.1.0 benchmark
+> node src/benchmark.js
+
+=== Medicion tecnica de rendimiento (CP-10) ===
+Entorno Node.js        : v26.13.1 (win32)
+Operaciones ejecutadas : 100 (40 crear, 20 consultar, 20 actualizar, 20 eliminar)
+Tiempo total           : 707.59 ms
+Tiempo promedio        : 7.08 ms  (umbral <= 50 ms)
+Percentil 95 (P95)     : 9.85 ms  (umbral <= 100 ms)
+Minimo / Maximo        : 1.89 ms / 23.73 ms
+Resultado CP-10        : APROBADO

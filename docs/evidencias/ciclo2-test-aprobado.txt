@@ -1,0 +1,22 @@
+
+> gestor-tareas-auditoria-u4@1.1.0 test
+> node --test tests/taskService.test.js
+
+▶ Auditoria de calidad - Suite automatizada del Gestor de Tareas
+  ✔ CP-01 (Positivo): crea una tarea valida y persiste el registro en archivo JSON (25.3613ms)
+  ✔ CP-02 (Positivo): consulta todas las tareas y filtra correctamente por estado (41.9205ms)
+  ✔ CP-03 (Positivo): actualiza el estado de una tarea existente y guarda el cambio (32.6764ms)
+  ✔ CP-04 (Positivo): elimina una tarea existente y confirma su borrado en JSON (31.5181ms)
+  ✔ CP-05 (Negativo): rechaza la creacion de una tarea con titulo vacio o solo espacios (12.7602ms)
+  ✔ CP-06 (Limite): acepta titulo de 100 caracteres exactos y rechaza 101 caracteres (16.3318ms)
+  ✔ CP-07 (Negativo): rechaza estado invalido o ID inexistente sin alterar datos previos (24.0071ms)
+  ✔ CP-08 (Recuperacion): se recupera de un archivo JSON corrupto creando respaldo y operando sin caidas (33.5025ms)
+✔ Auditoria de calidad - Suite automatizada del Gestor de Tareas (221.468ms)
+ℹ tests 8
+ℹ suites 1
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 466.9618
